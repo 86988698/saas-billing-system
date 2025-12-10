@@ -49,4 +49,6 @@ public class User {
 
     private LocalDateTime lastLogin;
 
+    @ManyToOne
+    private Store store;
 }
